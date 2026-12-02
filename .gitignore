@@ -1,0 +1,9 @@
+/database/*.local.sql
+.env
+.env.*
+/public/uploads/**
+!/public/uploads/menu/
+!/public/uploads/menu/.htaccess
+*.log
+.DS_Store
+Thumbs.db

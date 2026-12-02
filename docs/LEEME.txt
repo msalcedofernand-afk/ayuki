@@ -1,0 +1,2 @@
+Consulta el README.md de la raíz para instalar Ayuki y colaborar en GitHub.
+La base inicial se instala desde database/install.sql.

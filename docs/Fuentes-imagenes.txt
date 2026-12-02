@@ -1,0 +1,10 @@
+# Fuentes de fotografías de Ayuki
+
+Imágenes de publicaciones propias de la cuenta oficial, para el proyecto universitario autorizado. Se guardaron localmente para servir desde XAMPP.
+
+- `ayuki-makis-1.jpg`, `ayuki-makis-2.jpg`: https://www.instagram.com/ayuki_cix/p/DRDgBYPAeeF/ (14 nov. 2025).
+- `ayuki-gyozas-1.jpg`, `ayuki-gyozas-2.jpg`, `ayuki-gyozas-3.jpg`: https://www.instagram.com/ayuki_cix/p/DQ5cNU2DV-J/ (10 nov. 2025).
+- `ayuki-onigiri-1.jpg`: https://www.instagram.com/ayuki_cix/p/DQp2mnRDe5b/ (4 nov. 2025).
+- `ayuki-ramen.jpg`: portada de https://www.instagram.com/ayuki_cix/reel/DWVWGPBjTW7/.
+
+No se utilizaron reposts de clientes. Solicitar originales al negocio para mayor resolución antes de una publicación comercial.
